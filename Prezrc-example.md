@@ -18,4 +18,4 @@ watch : false
 subCovers : false
 ```
 
-More details about formats, locations and options avaible [here](https://github.com/byteclubfr/prez/blob/master/CONFIG.md)
+More details about formats, locations and options available [here](https://github.com/byteclubfr/prez/blob/master/CONFIG.md)
