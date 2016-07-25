@@ -1,4 +1,4 @@
-prezrc example
+It's a simple `prezrc` example
 
 ```
 cat ~/.prezrc
@@ -18,3 +18,5 @@ dynamicTheme : true
 watch : false
 subCovers : false
 ```
+
+More details about formats, locations and options avaible [here](https://github.com/byteclubfr/prez/blob/master/CONFIG.md)
