@@ -1,21 +1,47 @@
-It's a simple `prezrc` example
+Simples `prezrc` example
 
-```
-slides : "slides"
-print : false
-printTheme : "league"
-theme : "league"
-highlightTheme : "zenburn"
-suchNotes : true
+## INI format
 
-skipReveal : false
-skipIndex : false
-skipUser : false
-keepHidden : false
-phantomjs : "phantomjs"
-dynamicTheme : true
-watch : false
-subCovers : false
+```ini
+slides = "slides"
+print = false
+printTheme = "league"
+theme = "league"
+highlightTheme = "zenburn"
+suchNotes = true
+
+skipReveal = false
+skipIndex = false
+skipUser = false
+keepHidden = false
+phantomjs = "phantomjs"
+dynamicTheme = true
+watch = false
+subCovers = false
 ```
+
+## JSON
+
+```json
+{
+  "slides": "slides",
+  "print": false,
+  "printTheme": "league",
+  "theme": "league",
+  "highlightTheme": "zenburn",
+  "suchNotes": true,
+
+  "skipReveal": false,
+  "skipIndex": false,
+  "skipUser": false,
+  "keepHidden": false,
+  "phantomjs": "phantomjs",
+  "dynamicTheme": true,
+  "watch": false,
+  "subCovers": false
+}
+```
+
+***
 
 More details about formats, locations and options available [here](https://github.com/byteclubfr/prez/blob/master/CONFIG.md)
