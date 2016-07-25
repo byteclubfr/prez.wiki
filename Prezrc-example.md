@@ -1,7 +1,6 @@
 It's a simple `prezrc` example
 
 ```
-cat ~/.prezrc
 slides : "slides"
 print : false
 printTheme : "league"
